@@ -1,0 +1,68 @@
+# 默认工作区与输出：全部不入库
+/media/
+/models/
+/work/
+/labels/
+/exports/
+/references/
+/dataset/
+/logs/
+/project.json
+
+# 临时文件
+.tmp-*
+*.tmp
+*.part
+*.log
+
+# 媒体与模型
+*.wav
+*.flac
+*.mp3
+*.m4a
+*.aac
+*.ogg
+*.opus
+*.mp4
+*.mkv
+*.mov
+*.avi
+*.webm
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+*.onnx
+*.bin
+
+# 候选/标签/导出清单
+labels*.jsonl
+candidates*.jsonl
+manifest.jsonl
+export.json
+review_labels_*.json
+review.html
+labels*.lock
+
+# 凭据与环境
+.env
+.env.*
+*.pem
+*.key
+credentials*.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# 操作系统
+.DS_Store
+Thumbs.db
+desktop.ini

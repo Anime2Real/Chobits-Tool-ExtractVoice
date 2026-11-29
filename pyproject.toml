@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "extractvoice"
+version = "0.1.0"
+description = "Local, character-agnostic voice clip extraction and human review toolkit"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "PolyForm Noncommercial 1.0.0" }
+authors = [{ name = "Anime2Real" }]
+dependencies = []
+
+[project.optional-dependencies]
+media = ["av>=12", "numpy>=1.24"]
+asr = ["faster-whisper>=1.1"]
+separate = ["demucs>=4.0"]
+speaker = ["speechbrain>=1.0", "torch>=2.0", "numpy>=1.24"]
+all = [
+    "av>=12",
+    "numpy>=1.24",
+    "faster-whisper>=1.1",
+    "demucs>=4.0",
+    "speechbrain>=1.0",
+    "torch>=2.0",
+]
+dev = ["pytest>=8"]
+
+[project.scripts]
+extractvoice = "extractvoice.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-q"

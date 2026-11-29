@@ -1,0 +1,19 @@
+Anime2Real
+Copyright (c) 2025-2026 Anime2Real
+
+No third-party source code or model weights are bundled in this repository
+beyond the dependencies declared in the project manifest. Optional runtime
+dependencies are installed by the user and remain under their own licenses.
+
+Third-party names referenced by the documentation belong to their respective
+owners, including but not limited to:
+
+- PyAV and FFmpeg
+- faster-whisper, CTranslate2, and Whisper
+- Demucs
+- SpeechBrain
+- Python and its standard library
+
+Characters, voice actors, animation audio, music, and other media are not
+included and are not licensed by this repository. See ASSETS.md and
+docs/rights.md.
