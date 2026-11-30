@@ -1,8 +1,8 @@
 <div align="center">
-	<h1>Chobits-Tool-ExtractVoice</h1>
+	<h1>Anime2Real-Tool-ExtractVoice</h1>
 	<p>本地角色语音提取工具：角色无关、离线优先、人工复核</p>
 	<p>
-		<a href="https://github.com/Anime2Real/Chobits-Tool-ExtractVoice"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-Chobits--Tool--ExtractVoice-181717?logo=github"></a>
+		<a href="https://github.com/Anime2Real/Anime2Real-Tool-ExtractVoice"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-Anime2Real--Tool--ExtractVoice-181717?logo=github"></a>
 		<a href="LICENSE"><img alt="Code: PolyForm NC 1.0.0" src="https://img.shields.io/badge/Code-PolyForm%20NC%201.0.0-orange.svg"></a>
 		<a href="LICENSE-DOCS"><img alt="Docs: CC BY-NC-SA 4.0" src="https://img.shields.io/badge/Docs-CC%20BY--NC--SA%204.0-lightgrey.svg"></a>
 		<img alt="Python 3.10+" src="https://img.shields.io/badge/Python-3.10%2B-blue.svg">
@@ -17,7 +17,7 @@
 
 ## 这是什么
 
-`Chobits-Tool-ExtractVoice` 是一个**本地命令行工具**，用于从用户自备的媒体中提取候选语音片段，按人工参考片段排序，经过**人工逐条复核**后，只把明确标记为 `accept` 的片段导出到显式输出目录。它不绑定任何角色，也不内置任何作品数据。
+`Anime2Real-Tool-ExtractVoice` 是一个**本地命令行工具**，用于从用户自备的媒体中提取候选语音片段，按人工参考片段排序，经过**人工逐条复核**后，只把明确标记为 `accept` 的片段导出到显式输出目录。它不绑定任何角色，也不内置任何作品数据。
 
 ```text
 本地媒体

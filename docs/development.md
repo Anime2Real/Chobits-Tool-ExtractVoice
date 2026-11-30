@@ -8,7 +8,7 @@
 ## 1. 范围与目录
 
 ```text
-Chobits-Tool-ExtractVoice/
+Anime2Real-Tool-ExtractVoice/
 ├── README.md
 ├── LICENSE / LICENSE-DOCS / NOTICE
 ├── ASSETS.md / COMMERCIAL.md / LICENSE-HISTORY.md

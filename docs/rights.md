@@ -7,7 +7,7 @@
 
 ## 1. 工具，不是数据集
 
-`Chobits-Tool-ExtractVoice` 只提供**软件**：
+`Anime2Real-Tool-ExtractVoice` 只提供**软件**：
 
 - 不包含任何动画、影视、音乐、录音、声优音频或角色语音片段；
 - 不包含任何模型权重、预训练文件或试点产物；

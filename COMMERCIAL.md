@@ -34,7 +34,7 @@
 
 Anime2Real <anime2real@163.com>
 
-邮件主题请注明 `Commercial License - Chobits-Tool-ExtractVoice`，并说明：
+邮件主题请注明 `Commercial License - Anime2Real-Tool-ExtractVoice`，并说明：
 
 - 使用场景与产品形态；
 - 分发方式（内部/私有部署/公开服务/硬件）；

@@ -4,7 +4,7 @@
 - 日期：2026-11-29
 - 状态：契约核心模块与 CLI 已实现；160 项 pytest 通过（本机 Python 3.12）；可选 GPU 链路未验证
 
-本目录描述 `Chobits-Tool-ExtractVoice` 的命令、数据流、复核与权利边界。当前 160 项测试通过；本轮已补充输出扩展名/受保护目录、`reviewed_at` 5 分钟上限与单调追加、复核懒校验 WAV、HTTP 1s timeout、`validate --export` 交叉核对等行为。
+本目录描述 `Anime2Real-Tool-ExtractVoice` 的命令、数据流、复核与权利边界。当前 160 项测试通过；本轮已补充输出扩展名/受保护目录、`reviewed_at` 5 分钟上限与单调追加、复核懒校验 WAV、HTTP 1s timeout、`validate --export` 交叉核对等行为。
 
 | 文档 | 内容 | 适合谁 |
 |---|---|---|
